@@ -60,10 +60,6 @@
     "0E50AF:Fallout4.esm",
     "049BE0:Fallout4.esm"
   ],
-  "Timestamp": 11855,
-  "UnknownGroupData": 32758,
-  "TemporaryTimestamp": 11855,
-  "TemporaryUnknownGroupData": 517,
   "Temporary": [
     {
       "MutagenObjectType": "PlacedObject",
@@ -167,7 +163,7 @@
       "Base": "000F9F:SSTFungalForest.esp",
       "LocationReference": "002CF0:Fallout4.esm",
       "Position": "-90864.41, -66400.1, -3000",
-      "Rotation": "0, -0, 2.1379724"
+      "Rotation": "0, 0, 2.1379724"
     },
     {
       "MutagenObjectType": "PlacedObject",

@@ -1,0 +1,25 @@
+{
+  "ModKey": "SOTS - The Fungal Forest.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "DEFAULT",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "SouthOfTheSea.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "SSTFungalForest.esp",
+        "FileSize": 0
+      }
+    ],
+    "INTV": "0x01000000"
+  }
+}

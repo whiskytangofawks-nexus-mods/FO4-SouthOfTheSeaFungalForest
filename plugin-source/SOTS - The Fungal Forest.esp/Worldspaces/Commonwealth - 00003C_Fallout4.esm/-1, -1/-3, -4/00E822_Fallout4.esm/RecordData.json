@@ -258,10 +258,6 @@
       "CombinedMesh": 524771173
     }
   ],
-  "Timestamp": 11855,
-  "UnknownGroupData": 32758,
-  "TemporaryTimestamp": 11855,
-  "TemporaryUnknownGroupData": 517,
   "Temporary": [
     {
       "MutagenObjectType": "PlacedObject",
@@ -274,7 +270,7 @@
       "Base": "000FA2:SSTFungalForest.esp",
       "LocationReference": "002CF0:Fallout4.esm",
       "Position": "-65921.625, -128808.03, -3000",
-      "Rotation": "0, -0, 0.75054556"
+      "Rotation": "0, 0, 0.75054556"
     }
   ],
   "MajorFlags": [
