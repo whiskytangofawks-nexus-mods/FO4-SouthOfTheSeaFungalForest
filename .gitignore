@@ -5,3 +5,5 @@
 !/plugin-source/
 !/plugin-source/**
 !/South\ of\ the\ Sea\ -\ Fungal\ Forest.manifest.json
+!/.github/
+!/.github/**
